@@ -1,0 +1,297 @@
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+  align-items: start;
+}
+
+.settings-card {
+  padding: 1.55rem;
+  border-radius: 16px;
+  background: rgba(13, 19, 42, 0.88);
+  border: 1px solid rgba(139, 92, 246, 0.24);
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.56);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.settings-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.settings-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.toggle-row:hover {
+  border-color: rgba(168, 85, 247, 0.42);
+}
+
+.toggle-row strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #f1f5f9;
+}
+
+.toggle-row span {
+  display: block;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 0.15rem;
+}
+
+.settings-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: #8b5cf6;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Shared form controls for Settings & PasswordField */
+.settings-card .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.settings-card .form-label {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.settings-card .form-input {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  font-size: 0.93rem;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 10px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.settings-card .form-input::placeholder {
+  color: #64748b;
+}
+
+.settings-card .form-input:hover {
+  border-color: rgba(168, 85, 247, 0.45);
+}
+
+.settings-card .form-input:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.22);
+}
+
+.settings-card .password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.settings-card .form-input--password {
+  padding-right: 5.2rem;
+}
+
+.settings-card .password-input-wrapper.has-error .form-input {
+  border-color: #f87171;
+}
+
+.settings-card .password-toggle-btn {
+  position: absolute;
+  right: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #94a3b8;
+  background: rgba(30, 41, 59, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.settings-card .password-toggle-btn:hover {
+  color: #e2e8f0;
+  border-color: rgba(168, 85, 247, 0.45);
+}
+
+.settings-card .eye-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.settings-card .field-error {
+  font-size: 0.81rem;
+  color: #fca5a5;
+}
+
+.settings-notice {
+  padding: 0.8rem 0.95rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: #bae6fd;
+  background: rgba(14, 116, 144, 0.2);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+}
+
+.settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.2rem;
+}
+
+/* Session & Logout Card */
+.session-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(248, 113, 113, 0.24);
+}
+
+.session-box strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #f8fafc;
+}
+
+.session-box span {
+  display: block;
+  font-size: 0.82rem;
+  color: #94a3b8;
+  margin-top: 0.15rem;
+}
+
+.logout-trigger-btn,
+.logout-confirm-btn {
+  padding: 0.68rem 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fecaca;
+  background: rgba(153, 27, 27, 0.38);
+  border: 1px solid rgba(248, 113, 113, 0.45);
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.logout-trigger-btn:hover,
+.logout-confirm-btn:hover {
+  color: #ffffff;
+  background: rgba(185, 28, 28, 0.65);
+  border-color: rgba(248, 113, 113, 0.72);
+}
+
+/* Logout Confirmation Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(2, 6, 23, 0.76);
+  backdrop-filter: blur(5px);
+}
+
+.logout-modal {
+  width: 100%;
+  max-width: 440px;
+  padding: 1.65rem;
+  border-radius: 16px;
+  background: #0d132a;
+  border: 1px solid rgba(168, 85, 247, 0.38);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.logout-modal-title {
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.logout-modal-text {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.logout-modal-actions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.logout-trigger-btn:focus-visible,
+.logout-confirm-btn:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1020px) {
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .settings-card {
+    padding: 1.2rem;
+  }
+
+  .settings-actions .action-btn,
+  .logout-trigger-btn,
+  .logout-modal-actions .action-btn,
+  .logout-modal-actions .logout-confirm-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
